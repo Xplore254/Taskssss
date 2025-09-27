@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Essinjinee\\RiderProjects\\ConsoleApp2\\ConsoleApp2\\ConsoleApp2.csproj": {}
+    "C:\\Users\\Essinjinee\\RiderProjects\\Taskssss\\ConsoleApp2\\ConsoleApp2.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Essinjinee\\RiderProjects\\ConsoleApp2\\ConsoleApp2\\ConsoleApp2.csproj": {
+    "C:\\Users\\Essinjinee\\RiderProjects\\Taskssss\\ConsoleApp2\\ConsoleApp2.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Essinjinee\\RiderProjects\\ConsoleApp2\\ConsoleApp2\\ConsoleApp2.csproj",
+        "projectUniqueName": "C:\\Users\\Essinjinee\\RiderProjects\\Taskssss\\ConsoleApp2\\ConsoleApp2.csproj",
         "projectName": "ConsoleApp2",
-        "projectPath": "C:\\Users\\Essinjinee\\RiderProjects\\ConsoleApp2\\ConsoleApp2\\ConsoleApp2.csproj",
+        "projectPath": "C:\\Users\\Essinjinee\\RiderProjects\\Taskssss\\ConsoleApp2\\ConsoleApp2.csproj",
         "packagesPath": "C:\\Users\\Essinjinee\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Essinjinee\\RiderProjects\\ConsoleApp2\\ConsoleApp2\\obj\\",
+        "outputPath": "C:\\Users\\Essinjinee\\RiderProjects\\Taskssss\\ConsoleApp2\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\Essinjinee\\AppData\\Roaming\\NuGet\\NuGet.Config"
